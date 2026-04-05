@@ -1,0 +1,51 @@
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pusat Bantuan - Kartu Hilang</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h2 class="brand">Layanan Bantuan</h2>
+            <h1>Kartu ATM Hilang?</h1>
+            <p class="subtitle">Jangan Panik! Segera Lakukan Ini!</p>
+        </header>
+
+        <main>
+            <div class="step-card">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <p>Cobalah untuk mengingat kembali kapan dan di mana Anda terakhir menggunakan kartu. Semakin banyak informasi yang Anda ingat, semakin baik.</p>
+                </div>
+            </div>
+
+            <div class="step-card highlight">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <p>Segera hubungi pusat layanan kami untuk melakukan blokir kartu melalui kanal pengaduan berikut:</p>
+                    <ul class="contact-list">
+                        <li><strong>Layanan Telepon:</strong> 1500000 (Dalam Negeri)</li>
+                        <li><strong>Layanan Luar Negeri:</strong> +62 21 8000 0000</li>
+                        <li><strong>WhatsApp:</strong> +62 812 3456 7890</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="step-card">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <p>Kartu Anda akan terblokir dan saldo Anda aman terjaga. Datangi kantor cabang terdekat untuk melakukan pemesanan kartu baru.</p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Pusat Bantuan Terpadu &copy; 2026</p>
+        </div>
+    </div>
+
+</body>
+</html>
